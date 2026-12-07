@@ -471,6 +471,12 @@ The general pre-training corpora are large-scale datasets composed of extensive 
   - License: The Terms of the Original Licenses
   - Source: Permissively-licensed source code files
 
+- **moonbit-corpus  2026-12 | All | PL (MoonBit 1.0) | HG & CI | [Github](https://github.com/wehhew/moonbit-corpus) | [Dataset](https://huggingface.co/datasets/wehhew/moonbit-corpus) | [Dashboard](https://wehhew.github.io/moonbit-corpus-site/)**
+  - Publisher: wehhew
+  - Size: 47.63M Tokens (CPT) + 3,607 pairs (SFT) + 275 tasks (RLVR)
+  - License: Apache-2.0 (permissive code splits); CC-BY-SA-4.0 (isolated docs split)
+  - Source: mooncakes.io, official MoonBit repos, and permissive community repos (compiler- and Wasm-sandbox-verified)
+
 
 #### Parallel Corpus
 
@@ -1936,6 +1942,9 @@ The preference evaluation methods for preference datasets can be categorized int
 - **Big-Math 2025-2 | [Paper](https://arxiv.org/abs/2502.17387) | [Github](https://github.com/SynthLabsAI/big-math) | [Dataset](https://huggingface.co/datasets/SynthLabsAI/Big-Math-RL-Verified)**
 
   - Publisher: SynthLabs et al.
+
+- **moonbit-corpus (rl_verifiable)  2026-12 | [Github](https://github.com/wehhew/moonbit-corpus) | [Dataset](https://huggingface.co/datasets/wehhew/moonbit-corpus)**
+  - Publisher: wehhew
 
 ## Evaluation Datasets
 Evaluation datasets are a carefully curated and annotated set of data samples used to assess the performance of LLMs across various tasks.**Datasets are classified based on evaluation domains.**
