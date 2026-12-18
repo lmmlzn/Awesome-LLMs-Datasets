@@ -743,6 +743,14 @@ Domain-specific pre-training corpora are LLM datasets customized for specific fi
   - Category: Academic Materials
   - Domain: Medical
 
+- **Health Vietnam Multilingual Health & Clinical Reference Taxonomy  2026-12 | All | Multi (15) | HG | [Github](https://github.com/healthvietnam/healthvietnam.com) | [Dataset](https://zenodo.org/records/25181432)**
+  - Publisher: Health Vietnam
+  - Size: 211 KB (compressed archive)
+  - License: CC-BY-4.0
+  - Source: Multilingual medical encyclopedia taxonomy, 28 clinical specialties, and WHO Asia-Pacific clinical calculator methodologies
+  - Category: Multi
+  - Domain: Medical
+
 #### Math <a id="math03"></a>
 
 - **Proof-Pile-2  2023-10 | All | EN | HG & CI | [Paper](https://arxiv.org/pdf/2310.10631.pdf) | [Github](https://github.com/EleutherAI/math-lm) | [Dataset](https://huggingface.co/datasets/EleutherAI/proof-pile-2) | [Website](https://blog.eleuther.ai/llemma/)**
