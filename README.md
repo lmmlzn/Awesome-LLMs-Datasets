@@ -4665,6 +4665,10 @@ Multitask datasets hold significance as they can be concurrently utilized for di
 
 ## Retrieval Augmented Generation (RAG) Datasets <a id="retrieval-augmented-generation-rag-datasets"></a>
 
+- **Web-Social-Data-API-Benchmark-2026  2026-12 | [Paper](https://doi.org/10.5281/zenodo.25315581) | [Github](https://github.com/open-data-benchmarks/data-api-benchmark-harness) | [PyPI](https://pypi.org/project/odb-bench/) | [Dataset](https://huggingface.co/datasets/open-data-benchmarks/web-social-data-api-benchmark-2026) | [Website](https://bestdataapi.com/)**
+  
+  - Publisher: Open Data Benchmarks Research Collective.
+
 - **CRUD-RAG  2024-1 | [Paper](https://arxiv.org/abs/2401.17043) | [Github](https://github.com/IAAR-Shanghai/CRUD_RAG) | [Dataset](https://github.com/IAAR-Shanghai/CRUD_RAG)**
   
   - Publisher: University of Science and Technology of China et al.
